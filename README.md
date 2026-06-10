@@ -30,7 +30,7 @@
 ## 💻 Tech Stack:
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,ts,tailwind,git,github,figma,d3,vscode" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,ts,tailwind,react,git,github,figma,d3,vscode,nodejs,expressjs,mysql,mongodb,vite" />
 
 </p>
 
