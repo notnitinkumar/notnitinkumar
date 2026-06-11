@@ -11,7 +11,7 @@
 
 
 ## 💫 About Me:
-🔭 I’m currently working on GEONEX<br>🌱 I’m currently learning Backend and Advanced Algorithms<br>⚡ Fun fact Degree says Geologist. Curiosity made me a Developer. Passion turned me into a Competitive Programmer. Next stop: Content Creator.
+🌱 I’m currently learning Backend and Advanced Algorithms<br>⚡ Fun fact Degree says Geologist. Curiosity made me a Developer. Passion turned me into a Competitive Programmer. Next stop: Content Creator.
 
 ## 🚀 Enter My World
 
